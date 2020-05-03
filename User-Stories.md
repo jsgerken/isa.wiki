@@ -12,3 +12,8 @@
 4. As a manufacturer I should be able to create a new product listing
 5. As a user I should be able to view my profile details
 6. As a user I should be able to edit my profile details
+
+**Project 5**
+1. As a user I should be able to search for items by name
+2. As a user I should be able to organize search results by relevancy or most popular
+2. As a user I should be able to view the most viewed products on the website
