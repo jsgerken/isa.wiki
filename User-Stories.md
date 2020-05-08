@@ -17,3 +17,8 @@
 1. As a user I should be able to search for items by name
 2. As a user I should be able to organize search results by relevancy or most popular
 2. As a user I should be able to view the most viewed products on the website
+
+**Project 6**
+1. As an admin, whenever I make a new commit all my unit/integration tests should be ran
+2. As an user, my requests to the site should be load balanced across multiple servers
+3. As a manufacturer, I should be able to upload an image of my product from my computer
